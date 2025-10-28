@@ -1,7 +1,4 @@
-codecov:
- token: 1927822f-debe-4fed-85c6-b6e0a48d5ebd
-
- comment: false
+comment: false
 
 coverage:
   status:
